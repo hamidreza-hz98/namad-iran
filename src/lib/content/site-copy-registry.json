@@ -1,0 +1,1366 @@
+{
+  "42ffb8cea2213293": {
+    "group": "src/app/(public)/about/page.tsx",
+    "default": "داستان نماد ایران"
+  },
+  "69c083c0d4c6e260": {
+    "group": "src/app/(public)/about/page.tsx",
+    "default": "اطلاعات تکمیلی درباره مجموعه به‌زودی منتشر می‌شود."
+  },
+  "eabdc39a18a950e2": {
+    "group": "src/app/(public)/about/page.tsx",
+    "default": "راه‌های ارتباطی"
+  },
+  "06ecb26ea576e48a": {
+    "group": "src/app/(public)/categories/page.tsx",
+    "default": "راهکارهای بسته‌بندی"
+  },
+  "84901a7227f104b6": {
+    "group": "src/app/(public)/categories/page.tsx",
+    "default": "دسته‌بندی‌ها"
+  },
+  "8985457c5cf3b852": {
+    "group": "src/app/(public)/categories/page.tsx",
+    "default": "مسیر مناسب برای آشنایی با انواع بسته‌بندی را انتخاب کنید."
+  },
+  "f8e86a2458c448db": {
+    "group": "src/app/(public)/categories/page.tsx",
+    "default": "مشاهده دسته‌بندی"
+  },
+  "ddae02fe149a28f9": {
+    "group": "src/app/(public)/categories/page.tsx",
+    "default": "در این صفحه دسته‌ای وجود ندارد."
+  },
+  "3d0159a625049d87": {
+    "group": "src/app/(public)/categories/page.tsx",
+    "default": "هنوز دسته‌بندی‌ای منتشر نشده است."
+  },
+  "0a60957c03a880ce": {
+    "group": "src/app/(public)/categories/page.tsx",
+    "default": "برای مشاهده دسته‌های موجود دوباره سر بزنید."
+  },
+  "ef23dea31d3f0d61": {
+    "group": "src/app/(public)/categories/page.tsx",
+    "default": "صفحه قبل"
+  },
+  "1a5be158ef09a808": {
+    "group": "src/app/(public)/categories/page.tsx",
+    "default": "صفحه"
+  },
+  "084e7e87751edbbf": {
+    "group": "src/app/(public)/categories/page.tsx",
+    "default": "صفحه بعد"
+  },
+  "d32a35754f31b5ef": {
+    "group": "src/app/(public)/categories/[slug]/page.tsx",
+    "default": "همه دسته‌بندی‌ها"
+  },
+  "c84bb7b511fb88e1": {
+    "group": "src/app/(public)/categories/[slug]/page.tsx",
+    "default": "دسته‌بندی بسته‌بندی"
+  },
+  "2eac6b8f04b7eacc": {
+    "group": "src/app/(public)/categories/[slug]/page.tsx",
+    "default": "اطلاعات تکمیلی این دسته‌بندی به‌زودی ارائه می‌شود."
+  },
+  "4a357ce38ff0c22a": {
+    "group": "src/app/(public)/categories/[slug]/page.tsx",
+    "default": "محصولات این دسته"
+  },
+  "13aaa34fc806ab18": {
+    "group": "src/app/(public)/categories/[slug]/page.tsx",
+    "default": "نمونه‌کارهای این دسته"
+  },
+  "fe08e6ce6ec2e512": {
+    "group": "src/app/(public)/categories/[slug]/page.tsx",
+    "default": "خدمات این دسته"
+  },
+  "05c3a7f395d6811f": {
+    "group": "src/app/(public)/categories/[slug]/page.tsx",
+    "default": "هنوز محتوایی در این دسته منتشر نشده است."
+  },
+  "58009aac4c4aec28": {
+    "group": "src/app/(public)/categories/[slug]/page.tsx",
+    "default": "صفحه قبل"
+  },
+  "5127a05057da97d2": {
+    "group": "src/app/(public)/categories/[slug]/page.tsx",
+    "default": "صفحه"
+  },
+  "f24cdedad5a8ff77": {
+    "group": "src/app/(public)/categories/[slug]/page.tsx",
+    "default": "صفحه بعد"
+  },
+  "bc313177aa5d1ca5": {
+    "group": "src/app/(public)/consultation/page.tsx",
+    "default": "همراه شما از ایده تا اجرا"
+  },
+  "809f3cededc21181": {
+    "group": "src/app/(public)/consultation/page.tsx",
+    "default": "درخواست مشاوره تخصصی"
+  },
+  "12999b84de307ab1": {
+    "group": "src/app/(public)/consultation/page.tsx",
+    "default": "نوع محصول، صنعت و نیازتان را برای ما بنویسید."
+  },
+  "6abe49d154699df4": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "گفت‌وگو با نماد ایران"
+  },
+  "fcea460926d8c67e": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "تلفن"
+  },
+  "9d2827f212e2e389": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "ایمیل"
+  },
+  "a1e1377927e5c52d": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "نشانی"
+  },
+  "3798cb40089089bf": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "مشاهده مسیر"
+  },
+  "a46cc5db9ecd92f3": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "مسیریابی"
+  },
+  "053bc98665c877aa": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "مشاهده نقشه"
+  },
+  "495236a71f9c2144": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "ساعات پاسخ‌گویی"
+  },
+  "bfab8f0b018d6637": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "پیام‌رسان‌ها"
+  },
+  "ad9839f3d1bb9674": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "پیام‌رسان"
+  },
+  "99265fd670102507": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "راه ارتباطی هنوز ثبت نشده است."
+  },
+  "fa7361dfe75fdaa5": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "برای ما پیام بگذارید"
+  },
+  "f421a6b16f3a4e7d": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "پیام خود را از اینجا برای بررسی ارسال کنید."
+  },
+  "c3babae2e4c582cb": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "درخواست مشاوره تخصصی"
+  },
+  "278628e4dbc8b1f7": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "درخواست استعلام"
+  },
+  "c7c95f1a6afc031b": {
+    "group": "src/app/(public)/faq/page.tsx",
+    "default": "پاسخ پرسش‌های شما"
+  },
+  "aba9e95519d2298a": {
+    "group": "src/app/(public)/faq/page.tsx",
+    "default": "سوالات متداول"
+  },
+  "d8e80229c531d4ce": {
+    "group": "src/app/(public)/faq/page.tsx",
+    "default": "هنوز پرسشی ثبت نشده است."
+  },
+  "8dbc5ac7daf92e58": {
+    "group": "src/app/(public)/faq/page.tsx",
+    "default": "راه‌های ارتباطی"
+  },
+  "14a173a652e2b1ed": {
+    "group": "src/app/(public)/industries/page.tsx",
+    "default": "راهکارهای بسته‌بندی"
+  },
+  "e1a8530c40a0e662": {
+    "group": "src/app/(public)/industries/page.tsx",
+    "default": "صنایع"
+  },
+  "f3209755e20d7dc0": {
+    "group": "src/app/(public)/industries/page.tsx",
+    "default": "صنایع ثبت‌شده و راهکارهای مرتبط را مشاهده کنید."
+  },
+  "cb0007e86516e4c8": {
+    "group": "src/app/(public)/industries/page.tsx",
+    "default": "مشاهده صنعت"
+  },
+  "48b8bb76380ae337": {
+    "group": "src/app/(public)/industries/page.tsx",
+    "default": "در این صفحه صنعتی وجود ندارد."
+  },
+  "87a180f706f3cdb2": {
+    "group": "src/app/(public)/industries/page.tsx",
+    "default": "هنوز صنعتی منتشر نشده است."
+  },
+  "a20a91f5457e584b": {
+    "group": "src/app/(public)/industries/page.tsx",
+    "default": "برای مشاهده صنایع موجود دوباره سر بزنید."
+  },
+  "9df54760a5cd46d4": {
+    "group": "src/app/(public)/industries/page.tsx",
+    "default": "صفحه قبل"
+  },
+  "e6bc500c619ca5f1": {
+    "group": "src/app/(public)/industries/page.tsx",
+    "default": "صفحه"
+  },
+  "0566c7be7e1b2d86": {
+    "group": "src/app/(public)/industries/page.tsx",
+    "default": "صفحه بعد"
+  },
+  "f61e178d3b8e11f6": {
+    "group": "src/app/(public)/industries/[slug]/page.tsx",
+    "default": "همه صنایع"
+  },
+  "99d4b29e76b522c9": {
+    "group": "src/app/(public)/industries/[slug]/page.tsx",
+    "default": "صنایع"
+  },
+  "d513e263da25fc66": {
+    "group": "src/app/(public)/industries/[slug]/page.tsx",
+    "default": "اطلاعات تکمیلی این صنعت به‌زودی ارائه می‌شود."
+  },
+  "a05301d99f4f4e98": {
+    "group": "src/app/(public)/industries/[slug]/page.tsx",
+    "default": "محصولات مرتبط"
+  },
+  "690e885658d779f3": {
+    "group": "src/app/(public)/industries/[slug]/page.tsx",
+    "default": "نمونه‌کارهای مرتبط"
+  },
+  "44f59431c774dd9b": {
+    "group": "src/app/(public)/industries/[slug]/page.tsx",
+    "default": "خدمات مرتبط"
+  },
+  "a8869605a9cae204": {
+    "group": "src/app/(public)/industries/[slug]/page.tsx",
+    "default": "مشاهده جزئیات"
+  },
+  "ff80173546150150": {
+    "group": "src/app/(public)/industries/[slug]/page.tsx",
+    "default": "موردی در این صفحه ثبت نشده است."
+  },
+  "4bb1af520b385784": {
+    "group": "src/app/(public)/industries/[slug]/page.tsx",
+    "default": "صفحه قبل"
+  },
+  "7d6d275641e83764": {
+    "group": "src/app/(public)/industries/[slug]/page.tsx",
+    "default": "صفحه"
+  },
+  "dd07a0d2618a9908": {
+    "group": "src/app/(public)/industries/[slug]/page.tsx",
+    "default": "صفحه بعد"
+  },
+  "1c3a379332456d6b": {
+    "group": "src/app/(public)/inquiry/page.tsx",
+    "default": "شروع همکاری"
+  },
+  "1b6c38ceed7c6a75": {
+    "group": "src/app/(public)/inquiry/page.tsx",
+    "default": "درخواست استعلام"
+  },
+  "882b038a43bf57a2": {
+    "group": "src/app/(public)/inquiry/page.tsx",
+    "default": "جزئیات پروژه را برای بررسی با ما در میان بگذارید."
+  },
+  "2f4fee126eef9f82": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "هنرِ گشودن"
+  },
+  "073df1f6b9bd5829": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "هر جعبه،"
+  },
+  "c0496c35fcf43c5f": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "یک داستان"
+  },
+  "7f74db5a6d05ba90": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "در خود دارد."
+  },
+  "77ce98c77d4f6476": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "پایین بکشید"
+  },
+  "ce2c6620ff6b656e": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "۰۱ / روایت یک ایده"
+  },
+  "b0e4f655dfc6e938": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "۰۲"
+  },
+  "e79fbe878103689b": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "۰۲ / لحظهٔ گشودن"
+  },
+  "154771fda0cc78c8": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "فرم، رنگ، هویت"
+  },
+  "76d3339f9c2fc352": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "۰۳"
+  },
+  "14507ffb5af36cf5": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "برای ایده‌های شما،"
+  },
+  "30856a453111f020": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "بی‌انتها شکل داریم."
+  },
+  "d92865ab817373b0": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "از جعبه تا بسته‌بندی استوانه‌ای، هر فرم با نقش و جنس خود داستان متفاوتی را روایت می‌کند."
+  },
+  "59479ec17cc38dfd": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "کشف محصولات ↖"
+  },
+  "ec5ffb8ff58e09a5": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "۰۳ / دنیای فرم‌ها"
+  },
+  "dad68108fbd334aa": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "۰۴"
+  },
+  "f51eb1f747ffcb5d": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "بیشتر درباره ما ↖"
+  },
+  "dfa723856379d9ff": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "۰۴ / با هم بسازیم"
+  },
+  "472095d874f0a6ce": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "۰۵"
+  },
+  "2be8b22f0b5779da": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "گالری نمونه‌کارها"
+  },
+  "594ec9778aeeb1fb": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "نمونه‌کار منتخب"
+  },
+  "07a155defd6459be": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "مشاهده پروژه ↖"
+  },
+  "79c7cbd656fef4cc": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "جعبه"
+  },
+  "96699d0ea21faf71": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "بسته‌بندی استوانه‌ای"
+  },
+  "61dbc66cf9fc1a0e": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "پاکت"
+  },
+  "6b2564fb1afeaf17": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "تصویرسازی مفهومی"
+  },
+  "470eb664c826b1f4": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "نمایی الهام‌گرفته از دنیای بسته‌بندی"
+  },
+  "876f72c18d4afcea": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "تماشا کنید"
+  },
+  "c468df6a1accb49d": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "اطلاعیه‌ها و پیشنهادها"
+  },
+  "7589b29c9905eb26": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "نماد ایران"
+  },
+  "be62f38f187a03be": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "بیشتر بدانید ↖"
+  },
+  "57942782652768c4": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "پروژه‌های نماد ایران"
+  },
+  "1d5cc1d12bd202a4": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "نمونه‌کارها"
+  },
+  "8fe1490c19d50495": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "روایت‌هایی از ایده تا بسته‌بندی."
+  },
+  "7581d87143877593": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "فیلتر یا آدرس واردشده معتبر نیست یا دیگر در دسترس نیست."
+  },
+  "313c18c86700ae8a": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "پاک‌کردن فیلترها"
+  },
+  "dce28a566626f2a0": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "نتیجه"
+  },
+  "a5e1980cf05fd9b6": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "مشاهده پروژه"
+  },
+  "e77a63a1b05a8104": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "در این صفحه نمونه‌کاری وجود ندارد."
+  },
+  "943b03709f732ba1": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "موردی با فیلترهای انتخاب‌شده پیدا نشد."
+  },
+  "04cd927fc8cefbaa": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "صفحه قبل"
+  },
+  "c2cdfbd5d0a5a8c5": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "صفحه"
+  },
+  "cda40d4d44b6037f": {
+    "group": "src/app/(public)/portfolio/(list)/page.tsx",
+    "default": "صفحه بعد"
+  },
+  "c0a76d517e0013a9": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "همه نمونه‌کارها"
+  },
+  "711023772f8a67f4": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "نمونه‌کار نماد ایران"
+  },
+  "f7de0d242884bea6": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "دسته‌بندی:"
+  },
+  "3d68b1096ae1529e": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "صنایع:"
+  },
+  "2a9cea4ca911ef35": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "خدمات انجام‌شده:"
+  },
+  "8688e57ded3dd73a": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "درباره پروژه"
+  },
+  "aeaea7bf6a0a4a27": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "محصولات مرتبط"
+  },
+  "5bcdb90d23213141": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "خدمات مرتبط"
+  },
+  "13646e84838c9730": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "دنیای بسته‌بندی"
+  },
+  "919b7e9d05fa252e": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "محصولات"
+  },
+  "22cb036413d242d9": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "راهکارهایی برای معرفی و محافظت از محصول شما."
+  },
+  "bd3f72c13068847a": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "فیلتر یا آدرس واردشده معتبر نیست یا دیگر در دسترس نیست."
+  },
+  "ec26633aeb43284b": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "پاک‌کردن فیلترها"
+  },
+  "27143ad68cebb1a6": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "نتیجه"
+  },
+  "e93576f4d4daa96d": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "مشاهده محصول"
+  },
+  "ef510293bd263263": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "در این صفحه محصولی وجود ندارد."
+  },
+  "c939a0f93e975e21": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "موردی با فیلترهای انتخاب‌شده پیدا نشد."
+  },
+  "43317e5c49d37975": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "برای مشاهده محصولات دوباره سر بزنید."
+  },
+  "19cc1a5521cd9eff": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "صفحه قبل"
+  },
+  "103e7cb1cc56c5ec": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "صفحه"
+  },
+  "420879f0190982d7": {
+    "group": "src/app/(public)/products/(list)/page.tsx",
+    "default": "صفحه بعد"
+  },
+  "c24f65d9036f6947": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "همه محصولات"
+  },
+  "f9aca790aeb8fd87": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "محصولات نماد ایران"
+  },
+  "96503a307e0e3faa": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "دسته‌بندی:"
+  },
+  "2e9dc7c5ae28ed04": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "صنایع:"
+  },
+  "b0c00eade37f8950": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "درخواست مشاوره درباره این محصول"
+  },
+  "90e069b812214b2c": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "درخواست استعلام"
+  },
+  "a5e820bc6c622545": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "محصولات مرتبط"
+  },
+  "fb40ca93e21ff6ac": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "نمونه‌کارهای مرتبط"
+  },
+  "77a14d3e0f130dca": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "کشف مجموعه"
+  },
+  "3faefffa17e72122": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "جست‌وجو"
+  },
+  "e38684b1dc3a6567": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "برای جست‌وجو دست‌کم دو حرف از هر واژه را وارد کنید."
+  },
+  "288f0f0e153128ef": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "جست‌وجو موقتاً در دسترس نیست. لطفاً دوباره تلاش کنید."
+  },
+  "f56594d991ef2d8a": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "تلاش دوباره"
+  },
+  "5047a420b8c6487e": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "نتیجه برای «"
+  },
+  "1286f98e86bcf7e1": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "نتیجه‌ای برای «"
+  },
+  "c3a7e6e7179d20f5": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "» پیدا نشد."
+  },
+  "7b537c5ad18d0928": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "واژه دیگری را امتحان کنید."
+  },
+  "579d647e3f80a84c": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "صفحه قبل"
+  },
+  "1c794c54722cf7a9": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "صفحه"
+  },
+  "0991175aa99a4efb": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "صفحه بعد"
+  },
+  "56b8072edaa22510": {
+    "group": "src/app/(public)/services/(list)/page.tsx",
+    "default": "دنیای بسته‌بندی"
+  },
+  "741566a78092fde7": {
+    "group": "src/app/(public)/services/(list)/page.tsx",
+    "default": "خدمات"
+  },
+  "0a6bd94239fb11bb": {
+    "group": "src/app/(public)/services/(list)/page.tsx",
+    "default": "خدمات ثبت‌شده نماد ایران را مشاهده کنید."
+  },
+  "4f34233b8a5a8c29": {
+    "group": "src/app/(public)/services/(list)/page.tsx",
+    "default": "مشاهده خدمت"
+  },
+  "a24b7729abb27e7d": {
+    "group": "src/app/(public)/services/(list)/page.tsx",
+    "default": "در این صفحه خدمتی وجود ندارد."
+  },
+  "5ed8aee56159c693": {
+    "group": "src/app/(public)/services/(list)/page.tsx",
+    "default": "هنوز خدمتی منتشر نشده است."
+  },
+  "a5198bd22af33b89": {
+    "group": "src/app/(public)/services/(list)/page.tsx",
+    "default": "برای مشاهده خدمات دوباره سر بزنید."
+  },
+  "9dbaf5f6ec874328": {
+    "group": "src/app/(public)/services/(list)/page.tsx",
+    "default": "صفحه قبل"
+  },
+  "ee52adcfb2c171e2": {
+    "group": "src/app/(public)/services/(list)/page.tsx",
+    "default": "صفحه"
+  },
+  "48d95d7909e36b32": {
+    "group": "src/app/(public)/services/(list)/page.tsx",
+    "default": "صفحه بعد"
+  },
+  "82eeea3b0993bfad": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "همه خدمات"
+  },
+  "a929a40ce40b8822": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "خدمات نماد ایران"
+  },
+  "8702146eaa37242c": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "دسته‌بندی:"
+  },
+  "10845fff9c3ca4bc": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "صنایع:"
+  },
+  "e2c7cd1ad7e97239": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "مراحل ارائه خدمت"
+  },
+  "5e4f9e8953fd133d": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "درخواست مشاوره درباره این خدمت"
+  },
+  "88ddca5f8f00ef62": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "درخواست استعلام"
+  },
+  "676bcf62f1d43d40": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "نمونه‌کارهای مرتبط"
+  },
+  "48d608a0842fb3b4": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "درخواست شما ثبت شد. از همراهی شما سپاسگزاریم."
+  },
+  "61878a795ae9c754": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "نام و نام خانوادگی"
+  },
+  "3aa02c33f460a17b": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "شماره تلفن یا ایمیل"
+  },
+  "eb0445bd178d30fc": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "محصول یا خدمت مرتبط (اختیاری)"
+  },
+  "aa8a7946ccc01def": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "اگر موضوع مشخص است، آن را انتخاب کنید."
+  },
+  "ad26a7dfd676af91": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "بدون انتخاب"
+  },
+  "d75931d64bc79885": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "محصول"
+  },
+  "4329425b316e2538": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "خدمت"
+  },
+  "7772cfdcec37d3ac": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "نوع محصول یا بسته‌بندی"
+  },
+  "e627877f55eaad14": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "صنعت"
+  },
+  "d1ce470733246114": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "پیام شما"
+  },
+  "889ecde9ca06a725": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "شرح نیاز یا پروژه"
+  },
+  "77c736dd50259689": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "پیوست فایل (اختیاری)"
+  },
+  "1abea76d1f385916": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "JPEG، PNG، WebP یا PDF؛ حداکثر ۳ فایل، هر فایل ۴ و در مجموع ۸ مگابایت."
+  },
+  "f01001167df48cea": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "وب‌سایت"
+  },
+  "6c53dd0564ebc164": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "اطلاعات این فرم برای بررسی و پیگیری درخواست شما در اختیار نماد ایران قرار می‌گیرد."
+  },
+  "8c09e1cae44570f5": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "در حال ارسال…"
+  },
+  "872b4476f146689c": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "ارسال پیام"
+  },
+  "e8284fbb2e4b177c": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "ثبت درخواست مشاوره"
+  },
+  "874ea5a9edb302d4": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "ثبت درخواست استعلام"
+  },
+  "71e569b2620f2657": {
+    "group": "src/components/search-box.tsx",
+    "default": "جست‌وجوی سایت"
+  },
+  "d8afcd1e9059535a": {
+    "group": "src/components/search-box.tsx",
+    "default": "جست‌وجو…"
+  },
+  "a8e5d23d7806aac7": {
+    "group": "src/components/search-box.tsx",
+    "default": "نمایش نتایج جست‌وجو"
+  },
+  "c5281533f2f60554": {
+    "group": "src/components/search-box.tsx",
+    "default": "پیشنهادهای جست‌وجو"
+  },
+  "ebfa44014b3f8020": {
+    "group": "src/components/search-box.tsx",
+    "default": "در حال جست‌وجو…"
+  },
+  "9638f6d807ac90eb": {
+    "group": "src/components/search-box.tsx",
+    "default": "برای دیدن همه نتایج Enter را بزنید."
+  },
+  "8820dfe96d251bec": {
+    "group": "src/components/search-box.tsx",
+    "default": "نتیجه‌ای یافت نشد."
+  },
+  "4d8a97d5bb0e3ef5": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "فیلتر و مرتب‌سازی"
+  },
+  "f36affc1ae79d786": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "همه موارد"
+  },
+  "6bd5bc94f447c7b4": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "مرتب‌سازی"
+  },
+  "4341aa9af08fef62": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "ترتیب پیشنهادی"
+  },
+  "e54ecd969bddea28": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "جدیدترین"
+  },
+  "430d000e68e43e64": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "منتخب‌ها ابتدا"
+  },
+  "eef5d6a4c2b597f7": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "اعمال فیلتر"
+  },
+  "30497259c6035fb7": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "پاک‌کردن فیلترها"
+  },
+  "ddd2ca9d1417f5ed": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "کاتالوگ دیجیتال"
+  },
+  "ae92d24204e144a1": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "تصویری ثبت نشده است"
+  },
+  "53496b6a28f245e3": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "بزرگ‌نمایی تصویر"
+  },
+  "226a26a8ceceda1a": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "بزرگ‌نمایی ⤢"
+  },
+  "ed68308012950ab2": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "تصاویر گالری"
+  },
+  "61df3e3759e5b9ab": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "تصویر"
+  },
+  "abee6a128a609999": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "از"
+  },
+  "9a66fe7857e840be": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "بستن بزرگ‌نمایی"
+  },
+  "143ef463fb401955": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "بستن ✕"
+  },
+  "d74a809156b50cad": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "پیمایش تصاویر"
+  },
+  "a2130b8cc0590bf3": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "تصویر قبلی"
+  },
+  "ee88b5618ed8ddce": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "تصویر بعدی"
+  },
+  "27ca524402d6ed45": {
+    "group": "src/components/persian-unboxing.tsx",
+    "default": "پایین بکشید ↓"
+  },
+  "cd05ecc238c8c010": {
+    "group": "src/components/persian-unboxing.tsx",
+    "default": "پایان یک ورق، آغاز یک داستان"
+  },
+  "bf202e9f412a80d5": {
+    "group": "src/components/persian-unboxing.tsx",
+    "default": "به پایان این صفحه رسیدید."
+  },
+  "3db7480944afc947": {
+    "group": "src/components/persian-unboxing.tsx",
+    "default": "اما دنیای نماد ایران هنوز ادامه دارد."
+  },
+  "875002f26c276358": {
+    "group": "src/components/persian-unboxing.tsx",
+    "default": "ادامه کاوش در سایت"
+  },
+  "263dfc605980f54f": {
+    "group": "src/components/persian-unboxing.tsx",
+    "default": "محصولات ↖"
+  },
+  "1bf48fd9c457c5f7": {
+    "group": "src/components/persian-unboxing.tsx",
+    "default": "نمونه‌کارها ↖"
+  },
+  "17e4715424fc4236": {
+    "group": "src/components/persian-unboxing.tsx",
+    "default": "تماس با ما ↖"
+  },
+  "439dc84e18268388": {
+    "group": "src/components/shells-client.tsx",
+    "default": "رفتن به محتوای اصلی"
+  },
+  "92050d650ac4164c": {
+    "group": "src/components/shells-client.tsx",
+    "default": "نماد ایران، صفحه اصلی"
+  },
+  "71072bc0f37a30ce": {
+    "group": "src/components/shells-client.tsx",
+    "default": "ن"
+  },
+  "7ae60f35127afd9d": {
+    "group": "src/components/shells-client.tsx",
+    "default": "نماد ایران"
+  },
+  "7d273487705f2539": {
+    "group": "src/components/shells-client.tsx",
+    "default": "چاپ و بسته‌بندی"
+  },
+  "7f04be5aa264cb08": {
+    "group": "src/components/shells-client.tsx",
+    "default": "ناوبری اصلی"
+  },
+  "466a7d314f71b238": {
+    "group": "src/components/shells-client.tsx",
+    "default": "تماس با ما"
+  },
+  "3275e43d3c458cd2": {
+    "group": "src/components/shells-client.tsx",
+    "default": "باز کردن منو"
+  },
+  "920e5ac6434c49b1": {
+    "group": "src/components/shells-client.tsx",
+    "default": "منوی نماد ایران"
+  },
+  "6df67561a5aa48a7": {
+    "group": "src/components/shells-client.tsx",
+    "default": "بستن منو"
+  },
+  "a7659bbe06dfc277": {
+    "group": "src/components/shells-client.tsx",
+    "default": "تماس سریع با نماد ایران"
+  },
+  "6da6eac11d3600fa": {
+    "group": "src/components/shells-client.tsx",
+    "default": "تماس سریع"
+  },
+  "fe7502e0c446e5cf": {
+    "group": "src/components/shells-client.tsx",
+    "default": "پیام‌رسان"
+  },
+  "e3fd7da62a4ce04e": {
+    "group": "src/app/(public)/about/page.tsx",
+    "default": "درباره نماد ایران"
+  },
+  "b09207e564e72593": {
+    "group": "src/app/(public)/contact/page.tsx",
+    "default": "تماس با ما"
+  },
+  "52176a9f39ce3cd7": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "از ایده تا محصول نهایی؛ همراه شما در مهندسی، طراحی و اجرای چاپ و بسته‌بندی."
+  },
+  "387b2943a81f5836": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "جایی که کیفیت ساخت با هنر طراحی گره می‌خورد."
+  },
+  "6e3ba0c70284316b": {
+    "group": "src/app/(public)/page.tsx",
+    "default": "نماد ایران با تمرکز بر مهندسی چاپ و بسته‌بندی، راهکارهایی برای معرفی شایسته محصولات ارائه می‌کند."
+  },
+  "970299ebd6d80370": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "نوع بسته‌بندی"
+  },
+  "b67eba83fe604e3f": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "کاربرد"
+  },
+  "1665bf3b10100104": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "جنس"
+  },
+  "4cbbdea9a23df6a6": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "تکنیک چاپ"
+  },
+  "c2553a0517c4341f": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "ویژگی"
+  },
+  "eb5cf74111b4ac5f": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "مسئله مشتری"
+  },
+  "1bcfbe712863cfa7": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "راهکار ارائه‌شده"
+  },
+  "15032e5d742de66d": {
+    "group": "src/app/(public)/portfolio/[slug]/page.tsx",
+    "default": "نتیجه"
+  },
+  "b2020f6b00a38696": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "نوع بسته‌بندی"
+  },
+  "83797c19ed86cb5a": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "کاربرد"
+  },
+  "362b66b4bf45bbce": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "جنس"
+  },
+  "7ecdfbb30b30d39f": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "تکنیک چاپ"
+  },
+  "69f3c5f66fc570da": {
+    "group": "src/app/(public)/products/[slug]/page.tsx",
+    "default": "ویژگی"
+  },
+  "27904f3ed3e683ef": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "نوع بسته‌بندی"
+  },
+  "1fd490aeaf5aca8d": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "کاربرد"
+  },
+  "88beec514a3f4183": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "جنس"
+  },
+  "51e15e656c6259e1": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "تکنیک چاپ"
+  },
+  "db26800dfadcb091": {
+    "group": "src/app/(public)/services/[slug]/page.tsx",
+    "default": "ویژگی"
+  },
+  "25a3c79f09f13e04": {
+    "group": "src/components/search-box.tsx",
+    "default": "جست‌وجو موقتاً در دسترس نیست."
+  },
+  "887fa88ca1dcbd55": {
+    "group": "src/components/search-box.tsx",
+    "default": "دریافت پیشنهادها ممکن نشد."
+  },
+  "4b0aff9a05e7e8eb": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "ارسال انجام نشد."
+  },
+  "0c71b779d33e889e": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "ارسال انجام نشد؛ دوباره تلاش کنید."
+  },
+  "5942f9b66bec009e": {
+    "group": "src/components/inbound-form.tsx",
+    "default": "حداکثر ۳ فایل، هر فایل ۴ مگابایت و مجموعاً ۸ مگابایت مجاز است."
+  },
+  "39f45ec91506779d": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "نماد ایران"
+  },
+  "89332c6b15193419": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "بستن کاتالوگ و بازگشت به جزئیات"
+  },
+  "a65d83fdcd21985d": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "بستن"
+  },
+  "ce849b12b3149c3e": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "نمایشگاه دیجیتال"
+  },
+  "cbeff14a7bab68de": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "تصویری برای این مورد ثبت نشده است."
+  },
+  "40b314c1e9e9abbc": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "هنوز تصویری برای نمایش ثبت نشده است."
+  },
+  "57529ad927fc0978": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "پیمایش تصاویر"
+  },
+  "9636234f54376e6c": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "تصویر قبلی"
+  },
+  "6ac053429eb5676b": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "تصویر بعدی"
+  },
+  "70fdf1dabc578bd6": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "بازکردن نشانی مستقل"
+  },
+  "2b7145efa95d2ace": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "تصویر بسته‌بندی"
+  },
+  "765b6bc660d32511": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "بزرگ‌نمایی تصاویر"
+  },
+  "5059f0967d66f230": {
+    "group": "src/components/shells-client.tsx",
+    "default": "منوی اصلی"
+  },
+  "c66fe0ba8e7c53d8": {
+    "group": "src/components/shells-client.tsx",
+    "default": "مهندسی، مشاوره و اجرای چاپ و بسته‌بندی"
+  },
+  "b96f4d168cdc9fa4": {
+    "group": "src/components/search-box.tsx",
+    "default": "دسته‌بندی"
+  },
+  "22866591d7bd9fe3": {
+    "group": "src/components/search-box.tsx",
+    "default": "محصول"
+  },
+  "af1848447abd03c2": {
+    "group": "src/components/search-box.tsx",
+    "default": "نمونه‌کار"
+  },
+  "56b1f90ff3753d3e": {
+    "group": "src/components/search-box.tsx",
+    "default": "خدمت"
+  },
+  "0737269d75bd06ea": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "دسته‌بندی"
+  },
+  "d19807bcf0ddb372": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "محصول"
+  },
+  "f56f58d5be16e472": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "نمونه‌کار"
+  },
+  "571c23f2766bb840": {
+    "group": "src/app/(public)/search/page.tsx",
+    "default": "خدمت"
+  },
+  "cdebaf83a7230268": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "صنعت"
+  },
+  "105e7f34648e52a3": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "نوع بسته‌بندی"
+  },
+  "22cd455abf40b372": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "کاربرد"
+  },
+  "562d61befe5f0c00": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "جنس"
+  },
+  "3d455aa78bfcf338": {
+    "group": "src/components/listing-filters.tsx",
+    "default": "تکنیک چاپ"
+  },
+  "021c9531a153dc6c": {
+    "group": "src/components/related-section.tsx",
+    "default": "بیشتر ببینید"
+  },
+  "b90f9dc0dfb4ce5c": {
+    "group": "src/components/related-section.tsx",
+    "default": "مشاهده جزئیات"
+  },
+  "f28d892a1a218e30": {
+    "group": "src/app/not-found.tsx",
+    "default": "صفحه پیدا نشد"
+  },
+  "d08b91ad649dc11d": {
+    "group": "src/app/not-found.tsx",
+    "default": "نشانی موردنظر موجود نیست یا تغییر کرده است."
+  },
+  "6cb8046d55f24d5b": {
+    "group": "src/app/not-found.tsx",
+    "default": "بازگشت به صفحه اصلی"
+  },
+  "b2f24d1b0e3460e4": {
+    "group": "src/app/error.tsx",
+    "default": "مشکلی پیش آمد"
+  },
+  "7902c517d2e937ac": {
+    "group": "src/app/error.tsx",
+    "default": "لطفاً دوباره تلاش کنید."
+  },
+  "34cf196098b3685e": {
+    "group": "src/app/error.tsx",
+    "default": "تلاش دوباره"
+  },
+  "487e217e3d724269": {
+    "group": "src/components/ui.tsx",
+    "default": "در حال بارگذاری"
+  },
+  "77bf88def76b4ca2": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "تصویر {current} از {total}"
+  },
+  "b23955d677f3a88f": {
+    "group": "src/components/digital-catalog.tsx",
+    "default": "کاتالوگ دیجیتال {title}"
+  },
+  "35ae0554952e1a0d": {
+    "group": "src/components/product-gallery.tsx",
+    "default": "نمایش تصویر {current} از {total}"
+  },
+  "a6e210576a18e513": {
+    "group": "src/components/showcase.tsx",
+    "default": "سیستم طراحی · نمونه تعاملی"
+  },
+  "3db61a7c83d0318f": {
+    "group": "src/components/showcase.tsx",
+    "default": "جزئیاتی برای یک"
+  },
+  "6daa3e42e4256425": {
+    "group": "src/components/showcase.tsx",
+    "default": "تجربه روشن‌تر."
+  },
+  "1b89ebae18dc46e3": {
+    "group": "src/components/showcase.tsx",
+    "default": "این صفحه، نمونه قابل بررسی اجزای رابط است. محتوا و داده‌های آن نمایشی هستند و به پنل واقعی یا دیتابیس متصل نیستند."
+  },
+  "4067d45103388053": {
+    "group": "src/components/showcase.tsx",
+    "default": "اجزای پایه"
+  },
+  "25883ed4b4568bfd": {
+    "group": "src/components/showcase.tsx",
+    "default": "ساده، شفاف و کاربردی"
+  },
+  "94423aaa6de919a5": {
+    "group": "src/components/showcase.tsx",
+    "default": "دکمه‌ها، فرم‌ها و پنجره‌ها با رفتار راست‌چین و دسترسی از صفحه‌کلید."
+  },
+  "b43f6a3c1c0aa3b6": {
+    "group": "src/components/showcase.tsx",
+    "default": "کنترل‌های تعاملی"
+  },
+  "c744de54cd2c65b0": {
+    "group": "src/components/showcase.tsx",
+    "default": "مشاهده وضعیت‌ها"
+  },
+  "1dd714c9ee77e343": {
+    "group": "src/components/showcase.tsx",
+    "default": "نام نمونه"
+  },
+  "72b557cf930d28df": {
+    "group": "src/components/showcase.tsx",
+    "default": "این ورودی فقط برای نمایش است."
+  },
+  "487fd61e6cb44d8d": {
+    "group": "src/components/showcase.tsx",
+    "default": "نوع بسته‌بندی"
+  },
+  "61394b0b031367b0": {
+    "group": "src/components/showcase.tsx",
+    "default": "جعبه مقوایی"
+  },
+  "cfc7a0c2722ce3d4": {
+    "group": "src/components/showcase.tsx",
+    "default": "پاکت چندلایه"
+  },
+  "abe8d99e306e822a": {
+    "group": "src/components/showcase.tsx",
+    "default": "هاردباکس"
+  },
+  "0723059ad609de1d": {
+    "group": "src/components/showcase.tsx",
+    "default": "ایمیل نمونه"
+  },
+  "2dc27b3254aca77e": {
+    "group": "src/components/showcase.tsx",
+    "default": "مقادیر لاتین برای خوانایی چپ‌به‌راست نمایش داده می‌شوند."
+  },
+  "010465ee27cc3f5d": {
+    "group": "src/components/showcase.tsx",
+    "default": "الهام از متریال"
+  },
+  "c86bfbfec67376d1": {
+    "group": "src/components/showcase.tsx",
+    "default": "لایه، نور، بافت."
+  },
+  "790e34c52cb80603": {
+    "group": "src/components/showcase.tsx",
+    "default": "ترکیب سطوح تیره، شیشه نیمه‌شفاف و درخشش ملایم، از دقت و ظرافت جهان چاپ الهام می‌گیرد."
+  },
+  "9823f24ca07b69f8": {
+    "group": "src/components/showcase.tsx",
+    "default": "تصویرسازی مفهومی؛ نمونه پروژه واقعی نیست."
+  },
+  "4e8dec104a5a1486": {
+    "group": "src/components/showcase.tsx",
+    "default": "وضعیت‌ها"
+  },
+  "9d248d871a317102": {
+    "group": "src/components/showcase.tsx",
+    "default": "همیشه واضح و قابل فهم"
+  },
+  "bd30e2aef356321d": {
+    "group": "src/components/showcase.tsx",
+    "default": "هنوز محتوایی وجود ندارد"
+  },
+  "a27fb6255efb9225": {
+    "group": "src/components/showcase.tsx",
+    "default": "پس از افزودن محتوا، نتیجه در این بخش نمایش داده می‌شود."
+  },
+  "3077927abe997ec1": {
+    "group": "src/components/showcase.tsx",
+    "default": "درخواست نمونه دوباره بررسی شد."
+  },
+  "9b35421e692565af": {
+    "group": "src/components/showcase.tsx",
+    "default": "نمایش دوباره خطا"
+  },
+  "6386aaa26d78d952": {
+    "group": "src/components/showcase.tsx",
+    "default": "رابط مدیریت"
+  },
+  "21eb493e6a8fc00c": {
+    "group": "src/components/showcase.tsx",
+    "default": "آرام، سبک و خوانا"
+  },
+  "1ad25ad966938a4a": {
+    "group": "src/components/showcase.tsx",
+    "default": "پیش‌نمایش ساختار ظاهری مدیریت؛ بدون ورود یا داده واقعی."
+  },
+  "f55206afd0281d80": {
+    "group": "src/components/showcase.tsx",
+    "default": "نمای کلی"
+  },
+  "fd7d5186a17bb778": {
+    "group": "src/components/showcase.tsx",
+    "default": "فضایی روشن برای مدیریت محتوا"
+  },
+  "7470a4ba5c48a59e": {
+    "group": "src/components/showcase.tsx",
+    "default": "ساختار و کنترل‌های مدیریتی در تسک‌های بعدی به داده واقعی متصل می‌شوند."
+  },
+  "c636e380d378382e": {
+    "group": "src/components/showcase.tsx",
+    "default": "محتوای نمونه"
+  },
+  "219285d36fd8581d": {
+    "group": "src/components/showcase.tsx",
+    "default": "در این مرحله هیچ اطلاعاتی ذخیره نمی‌شود."
+  }
+}
