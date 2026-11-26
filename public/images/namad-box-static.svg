@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700">
+  <defs>
+    <linearGradient id="green" x2="1" y2="1"><stop stop-color="#376756"/><stop offset=".55" stop-color="#204a3b"/><stop offset="1" stop-color="#102f29"/></linearGradient>
+    <linearGradient id="side" x2="1" y2="1"><stop stop-color="#254e40"/><stop offset="1" stop-color="#102b26"/></linearGradient>
+    <linearGradient id="paper" x2=".8" y2="1"><stop stop-color="#e9dcc0"/><stop offset="1" stop-color="#b8a47d"/></linearGradient>
+    <linearGradient id="bronze" x2="0" y2="1"><stop stop-color="#f1dca5"/><stop offset=".45" stop-color="#ae8245"/><stop offset="1" stop-color="#e2c183"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#050e0b" stop-opacity=".55"/><stop offset="1" stop-color="#050e0b" stop-opacity="0"/></radialGradient>
+    <filter id="fibers"><feTurbulence type="fractalNoise" baseFrequency=".11 .5" numOctaves="3" seed="7"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".13"/></feComponentTransfer></filter>
+    <path id="petal" d="M0 -17 C-7 -22 -9 -31 0 -43 C9 -31 7 -22 0 -17Z"/>
+    <g id="rosette" fill="none" stroke="#dbbf82" stroke-width="1.3"><circle r="54"/><circle r="49" opacity=".7"/><g fill="#dbbf82" fill-opacity=".17"><use href="#petal"/><use href="#petal" transform="rotate(30)"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(150)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(210)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(300)"/><use href="#petal" transform="rotate(330)"/></g><circle r="15"/><circle r="9"/><circle r="3" fill="#dbbf82"/></g>
+    <clipPath id="lining"><path d="M213 348 L390 414 L604 350 L419 288Z"/></clipPath>
+    <clipPath id="lidlining"><path d="M218 328 L220 132 L423 55 L606 124 L604 327 L420 260Z"/></clipPath>
+  </defs>
+  <ellipse cx="410" cy="604" rx="340" ry="74" fill="url(#shadow)"/>
+  <!-- Open lid, framed in raised bronze -->
+  <path d="M199 343 L200 117 L422 32 L625 109 L625 344 L420 274Z" fill="url(#side)" stroke="#b99158" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M218 328 L220 132 L423 55 L606 124 L604 327 L420 260Z" fill="url(#paper)" stroke="#e3ca95" stroke-width="3"/>
+  <rect x="200" y="40" width="430" height="310" filter="url(#fibers)" clip-path="url(#lidlining)" opacity=".6"/>
+  <path d="M238 306 L239 145 L423 76 L586 137 L584 305 L420 245Z" fill="none" stroke="#a3855e" stroke-width="2" opacity=".55"/>
+  <g transform="translate(421 158) scale(.68 .58)" opacity=".48"><use href="#rosette"/></g>
+  <!-- Box body and textured, folded lining -->
+  <path d="M183 345 L389 418 L628 345 L628 494 L390 578 L183 497Z" fill="url(#green)" stroke="#b58f55" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M390 418 L628 345 L628 494 L390 578Z" fill="url(#side)"/>
+  <path d="M203 344 L420 271 L610 344 L390 424Z" fill="#173a30" stroke="url(#bronze)" stroke-width="8"/>
+  <path d="M213 348 L390 414 L604 350 L419 288Z" fill="url(#paper)"/>
+  <rect x="200" y="275" width="420" height="160" filter="url(#fibers)" clip-path="url(#lining)" opacity=".8"/>
+  <path d="M246 351 L393 399 L570 347 M245 351 L266 340 M570 347 L553 335" fill="none" stroke="#a38d68" stroke-width="2" opacity=".5"/>
+  <path d="M183 365 L390 438 L628 365 M183 479 L390 560 L628 475" fill="none" stroke="url(#bronze)" stroke-width="3" opacity=".8"/>
+  <path d="M390 420 L390 578" stroke="#d2ae70" stroke-width="4"/>
+  <g transform="translate(290 467) skewY(20) scale(.46 .46)" opacity=".82"><use href="#rosette"/></g>
+  <g transform="translate(510 465) skewY(-19) scale(.48 .48)" opacity=".82"><use href="#rosette"/></g>
+  <path d="M184 345 L390 418 L628 345" fill="none" stroke="#f1dca5" stroke-width="3" opacity=".8"/>
+</svg>
